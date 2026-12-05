@@ -1,3 +1,10 @@
+# RDesk
+RDesk — Reticulum chat, Reticulum Bridge and RNode in one device.\
+Reticulum Bridge — Wi-Fi, Bluetooth and LoRa bridge for Reticulum encrypted mesh network for ESP32 based on minireticulum library and RNode.
+
+
+---
+
 # RNode Firmware - Community Edition
 
 This is the community maintained fork of the open firmware which powers RNode devices. It has been created to continue to expand development and support for more hardware devices, as the upstream repository is no longer accepting PRs for new hardware support. The original repository by Mark Qvist can be found [here](https://github.com/markqvist/RNode_Firmware).
