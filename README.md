@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="http://reticulum.network/gfx/reticulum_logo_512.png" alt="Reticulum logo">
+  <a href="https://reticulum.network/"><img src="Documentation/images/reticulum_logo_512.png" alt="Reticulum logo"></a>
   <h1>RDesk</h1>
 </div>
 
