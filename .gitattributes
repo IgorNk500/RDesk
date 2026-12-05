@@ -11,6 +11,7 @@
 *.jpg   binary
 *.png   binary
 *.gif   binary
+*.webp  binary
 
 ###############################################################################
 # diff behavior for common document formats
