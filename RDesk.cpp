@@ -1,5 +1,5 @@
 // Include auto-generated header with function prototypes
-#include "ReticulumBridge.hpp"
+#include "RDesk.hpp"
 
 // Copyright (C) 2024, Mark Qvist
 
