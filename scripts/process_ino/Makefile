@@ -4,7 +4,7 @@ SCRIPT_PROCESS_INO := scripts/process_ino
 
 ROOT              ?= ../..
 PYTHON            ?= python
-PROJECT           ?= ReticulumBridge
+PROJECT           ?= RDesk
 MAIN_SOURCE_INO   ?= RNode_Firmware_CE.ino
 OUTPUT_SOURCE_CPP := $(PROJECT).cpp
 OUTPUT_HEADER_HPP := $(PROJECT).hpp
